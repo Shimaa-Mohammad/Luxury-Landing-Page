@@ -26,7 +26,11 @@ const router = createBrowserRouter([
 		path: '*', // Wildcard Route 404: match all unknown urls
 		element: <NotFound404 />,
 	},
-]);
+],
+{
+	basename:"/LandingPage"
+}
+);
 
 createRoot(document.getElementById('root')).render(
 	<StrictMode>
