@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mist-50:  oklch(98.7% 0.002 197.1);
+  --color-mist-100: oklch(96.3% 0.002 197.1);
+  --color-mist-300: oklch(82% 0.01 210);
+  --color-mist-500: oklch(56% 0.021 213.5);
+  --color-mist-700: oklch(37.8% 0.015 216);
+  --color-mist-900: oklch(18% 0.01 220);
+}
+*{
+  scroll-behavior: smooth;
+}
+
+.hero-bg{
+  background-image:linear-gradient(90deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.2) 50%, transparent 100%) , url('/images/heroBg.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height:100vh;
+ 
+}
