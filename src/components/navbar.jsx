@@ -36,7 +36,7 @@ const items = [
 <header className="fixed top-0 left-0 w-full z-50 px-6 py-4 bg-black/30">    <div className="max-w-7xl mx-auto flex justify-between items-center">
 
         {/* Logo */}
-        <h1 className="text-md tracking-[0.2em] text-2xl  uppercase text-white">
+        <h1 className="text-md tracking-[0.2em] text-xl  uppercase text-white">
           <span className="font-serif">Form</span> Studio
         </h1>
 
